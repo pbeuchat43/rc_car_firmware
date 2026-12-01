@@ -2,6 +2,8 @@
 
 Pico firmware for an RC-style drive ESC, steering servo and research camera pan servo. It owns the actuator source selection, receiver handover and command deadlines. It speaks [RC Car Protocol v1 (RCPv1)](docs/rcpv1.md) over USB. See the [design](docs/design.md).
 
+See the [contributor guide](AGENTS.md) for the shared naming and release conventions.
+
 ## Build
 
 Use Pico SDK and picotool 2.3.1 with the TinyUSB submodule initialized and the ARM cross compiler installed. Both Waveshare RP2040-Zero and RP2350-Zero are build targets. Provide a reviewed profile header. The example has GPIO12/13 for RC drive/steering, GPIO14/15 for the output pair and GPIO7 for pan. Its timings and pulse limits are starting values for bench qualification.
