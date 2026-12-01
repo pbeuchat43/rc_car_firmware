@@ -2,6 +2,9 @@
 
 Follow the [Lucid Conduct naming conventions](../robot_runtime/docs/naming-conventions.md) ([GitHub copy](https://github.com/pbeuchat43/robot_runtime/blob/dev/docs/naming-conventions.md)) when introducing or reviewing names.
 
+Use the [code structure and control flow guide](../robot_runtime/docs/code-structure-and-control-flow.md) ([GitHub copy](https://github.com/pbeuchat43/robot_runtime/blob/dev/docs/code-structure-and-control-flow.md)) when organizing implementation code.
+Use the [interface ownership and behavioral contracts guide](../robot_runtime/docs/interface-ownership-and-behavioral-contracts.md) ([GitHub copy](https://github.com/pbeuchat43/robot_runtime/blob/dev/docs/interface-ownership-and-behavioral-contracts.md)) when defining or changing a public interface.
+
 Firmware owns actuator authority, board and PWM behavior, and the RCPv1 wire contract. Read README.md, docs/design.md and docs/rcpv1.md for the active contracts. Keep the codec and literal fixtures synchronized with rc_car_interface when making a coordinated protocol change.
 
 Follow the shared [repository setup and release guide](../robot_runtime/docs/repository-setup-and-releases.md) ([GitHub copy](https://github.com/pbeuchat43/robot_runtime/blob/dev/docs/repository-setup-and-releases.md)) for branching, integration and releases.
